@@ -9,16 +9,16 @@
 
 | Tool | What it does for you | |
 |---|---|---|
-| [video-direction-plugin](https://github.com/derrtaderr/video-direction-plugin) | A Claude Code plugin that gives AI-made brand videos a director, so they stop looking generic | Claude Code plugin |
+| [brand-video-director](https://github.com/derrtaderr/brand-video-director) | A Claude Code plugin that gives AI-made brand videos a director, so they stop looking generic | Claude Code plugin |
 | [monday-pipeline-brief](https://github.com/derrtaderr/monday-pipeline-brief) | Know what changed in your HubSpot pipeline before Monday's meeting, with numbers that balance | HubSpot |
-| [signal-desk](https://github.com/derrtaderr/signal-desk) | A signal-to-outreach pipeline where every decision can be inspected, replayed and overruled | Outbound |
-| [revenue-sync](https://github.com/derrtaderr/revenue-sync) | Stripe billing and product usage, or your warehouse, written to HubSpot and reconciled against the source | RevOps |
+| [fact-checked-outreach](https://github.com/derrtaderr/fact-checked-outreach) | Turns a buying signal into an outreach email that code fact-checks, and only what a human approved word for word gets out | Outbound |
+| [stripe-to-hubspot-sync](https://github.com/derrtaderr/stripe-to-hubspot-sync) | Stripe billing and product usage, or your warehouse, written to HubSpot and reconciled against the source | RevOps |
 
 ## Also built
 
-- **Agents that check their own work** · [gtm-agent-evals](https://github.com/derrtaderr/gtm-agent-evals), [account-scout](https://github.com/derrtaderr/account-scout), [earn-autonomy](https://github.com/derrtaderr/earn-autonomy), [gtm-content-evals](https://github.com/derrtaderr/gtm-content-evals)
-- **Signals and strategy** · [signal-drift-detector](https://github.com/derrtaderr/signal-drift-detector), [gtm-architect](https://github.com/derrtaderr/gtm-architect), [strategy-benchmark](https://github.com/derrtaderr/strategy-benchmark), [business-brain](https://github.com/derrtaderr/business-brain)
-- **Shipping with agents** · [ship-check](https://github.com/derrtaderr/ship-check), [landed](https://github.com/derrtaderr/landed), [system-map](https://github.com/derrtaderr/system-map), [redaction-gate](https://github.com/derrtaderr/redaction-gate), [webhook-engine](https://github.com/derrtaderr/webhook-engine)
+- **Agents that check their own work** · [gtm-agent-testing](https://github.com/derrtaderr/gtm-agent-testing), [cited-account-research](https://github.com/derrtaderr/cited-account-research), [agent-autonomy-gate](https://github.com/derrtaderr/agent-autonomy-gate), [ai-content-quality-gate](https://github.com/derrtaderr/ai-content-quality-gate)
+- **Signals and strategy** · [stale-signal-filter](https://github.com/derrtaderr/stale-signal-filter), [gtm-plan-builder](https://github.com/derrtaderr/gtm-plan-builder), [gtm-strategy-benchmark](https://github.com/derrtaderr/gtm-strategy-benchmark), [cited-business-answers](https://github.com/derrtaderr/cited-business-answers)
+- **Shipping with agents** · [multi-agent-merge-gate](https://github.com/derrtaderr/multi-agent-merge-gate), [agent-claim-checker](https://github.com/derrtaderr/agent-claim-checker), [explain-this-repo](https://github.com/derrtaderr/explain-this-repo), [pii-redaction-gate](https://github.com/derrtaderr/pii-redaction-gate), [reliable-webhooks](https://github.com/derrtaderr/reliable-webhooks)
 
 ## Where I write
 
