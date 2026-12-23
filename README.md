@@ -12,6 +12,7 @@
 | **Lead routing** | Every form fill sent to the right owner in HubSpot, with a Slack message saying who and why | [n8n-lead-router](https://github.com/derrtaderr/n8n-lead-router) |
 | **Account matching** | Each website visit matched to its account in Salesforce or HubSpot, scored, with an alert that names the right rep | [website-visitor-alerts](https://github.com/derrtaderr/website-visitor-alerts) |
 | **Renewals and usage** | Renewal date, revenue and product usage on each HubSpot company, checked against Stripe | [stripe-to-hubspot-sync](https://github.com/derrtaderr/stripe-to-hubspot-sync) |
+| **Campaign attribution** | Which campaigns your buying committee touched before deals moved forward, from HubSpot | [campaign-attribution-report](https://github.com/derrtaderr/campaign-attribution-report) |
 | **Funnel reporting** | A report of where your leads and deals get lost, from your own CRM exports | [funnel-leak-report](https://github.com/derrtaderr/funnel-leak-report) |
 | **Pipeline reviews** | What changed in your HubSpot pipeline, before Monday's meeting | [monday-pipeline-brief](https://github.com/derrtaderr/monday-pipeline-brief) |
 | **Outbound** | An outreach email written from a buying signal, every fact sourced, ready for your approval | [outreach-email-generator](https://github.com/derrtaderr/outreach-email-generator) |
