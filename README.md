@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif">
-    <img src="assets/banner-light.gif" alt="Jason Derr, GTM engineer at Magnetiz. A pixel hacker types: building is no longer the bottleneck. distribution is." width="100%">
-  </picture>
+  <img src="assets/banner.gif" alt="Jason Derr, GTM Engineer. A searchlight sweeps a comic-book city at night, passes a blimp, and locks on the words: Find the bottleneck. Rescue the revenue." width="100%">
 </p>
 
 ## Start here
