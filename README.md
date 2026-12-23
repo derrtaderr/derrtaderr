@@ -7,18 +7,23 @@
 
 ## Start here
 
-| Tool | What it does for you | |
+| | What you get | Tool |
 |---|---|---|
-| [brand-video-director](https://github.com/derrtaderr/brand-video-director) | A Claude Code plugin that gives AI-made brand videos a director, so they stop looking generic | Claude Code plugin |
-| [monday-pipeline-brief](https://github.com/derrtaderr/monday-pipeline-brief) | Know what changed in your HubSpot pipeline before Monday's meeting, with numbers that balance | HubSpot |
-| [outreach-email-generator](https://github.com/derrtaderr/outreach-email-generator) | Turns a buying signal into an outreach email that code fact-checks, and only what a human approved word for word gets out | Outbound |
-| [stripe-to-hubspot-sync](https://github.com/derrtaderr/stripe-to-hubspot-sync) | Stripe billing and product usage, or your warehouse, written to HubSpot and reconciled against the source | RevOps |
+| **Lead routing** | Every form fill sent to the right owner in HubSpot, with a Slack message saying who and why | [n8n-lead-router](https://github.com/derrtaderr/n8n-lead-router) |
+| **Account matching** | Each website visit matched to its account in Salesforce or HubSpot, scored, with an alert that names the right rep | [website-visitor-alerts](https://github.com/derrtaderr/website-visitor-alerts) |
+| **Renewals and usage** | Renewal date, revenue and product usage on each HubSpot company, checked against Stripe | [stripe-to-hubspot-sync](https://github.com/derrtaderr/stripe-to-hubspot-sync) |
+| **Funnel reporting** | A report of where your leads and deals get lost, from your own CRM exports | [funnel-leak-report](https://github.com/derrtaderr/funnel-leak-report) |
+| **Pipeline reviews** | What changed in your HubSpot pipeline, before Monday's meeting | [monday-pipeline-brief](https://github.com/derrtaderr/monday-pipeline-brief) |
+| **Outbound** | An outreach email written from a buying signal, every fact sourced, ready for your approval | [outreach-email-generator](https://github.com/derrtaderr/outreach-email-generator) |
 
 ## Also built
 
-- **Agents that check their own work** · [gtm-agent-testing](https://github.com/derrtaderr/gtm-agent-testing), [account-brief-generator](https://github.com/derrtaderr/account-brief-generator), [agent-autonomy-gate](https://github.com/derrtaderr/agent-autonomy-gate), [ai-content-quality-gate](https://github.com/derrtaderr/ai-content-quality-gate)
-- **Signals and strategy** · [fresh-buying-signals](https://github.com/derrtaderr/fresh-buying-signals), [gtm-plan-builder](https://github.com/derrtaderr/gtm-plan-builder), [gtm-strategy-benchmark](https://github.com/derrtaderr/gtm-strategy-benchmark), [cited-business-answers](https://github.com/derrtaderr/cited-business-answers)
-- **Shipping with agents** · [multi-agent-merge-gate](https://github.com/derrtaderr/multi-agent-merge-gate), [agent-claim-checker](https://github.com/derrtaderr/agent-claim-checker), [explain-this-repo](https://github.com/derrtaderr/explain-this-repo), [pii-redaction-gate](https://github.com/derrtaderr/pii-redaction-gate), [reliable-webhooks](https://github.com/derrtaderr/reliable-webhooks)
+- **Know your accounts** · [account-brief-generator](https://github.com/derrtaderr/account-brief-generator), [fresh-buying-signals](https://github.com/derrtaderr/fresh-buying-signals)
+- **Plan your GTM** · [gtm-plan-builder](https://github.com/derrtaderr/gtm-plan-builder), [gtm-strategy-benchmark](https://github.com/derrtaderr/gtm-strategy-benchmark), [cited-business-answers](https://github.com/derrtaderr/cited-business-answers)
+- **Make on-brand video** · [brand-video-director](https://github.com/derrtaderr/brand-video-director)
+- **Trust your AI agents** · [gtm-agent-testing](https://github.com/derrtaderr/gtm-agent-testing), [agent-autonomy-gate](https://github.com/derrtaderr/agent-autonomy-gate), [ai-content-quality-gate](https://github.com/derrtaderr/ai-content-quality-gate), [agent-claim-checker](https://github.com/derrtaderr/agent-claim-checker)
+- **Build with agents** · [multi-agent-merge-gate](https://github.com/derrtaderr/multi-agent-merge-gate), [explain-this-repo](https://github.com/derrtaderr/explain-this-repo), [pii-redaction-gate](https://github.com/derrtaderr/pii-redaction-gate), [reliable-webhooks](https://github.com/derrtaderr/reliable-webhooks)
+- **For yourself** · [daily-job-shortlist](https://github.com/derrtaderr/daily-job-shortlist), [agent-hr](https://github.com/derrtaderr/agent-hr)
 
 ## Where I write
 
