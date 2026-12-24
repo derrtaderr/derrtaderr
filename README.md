@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.gif" alt="Jason Derr, GTM Engineer. A searchlight sweeps a comic-book city at night, passes a blimp, and locks on the words: Find the bottleneck. Rescue the revenue." width="100%">
+  <img src="assets/banner.gif" alt="Jason Derr, GTM Engineer. A rooftop light flickers on over a comic-book city at night and shows a GTM emblem in the sky, then the words: Find the bottleneck. Rescue the revenue." width="100%">
 </p>
 
 ## Start here
